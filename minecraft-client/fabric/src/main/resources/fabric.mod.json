@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "zmtq",
+  "version": "${version}",
+  "name": "Zmtq Client",
+  "description": "Zmtq Client: unified menu (Right Shift), HUD editor, PvP HUDs, zoom, performance monitor and FPS benchmark.",
+  "authors": [
+    "zmtq"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "assets/zmtq/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "gg.zmtq.client.fabric.ZmtqFabric"
+    ]
+  },
+  "mixins": [
+    "zmtq.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

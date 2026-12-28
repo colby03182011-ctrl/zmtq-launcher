@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/api.ts","./src/main.tsx","./src/store.tsx","./src/components/VoxelArt.tsx","./src/components/ui.tsx","./src/pages/Account.tsx","./src/pages/Console.tsx","./src/pages/Home.tsx","./src/pages/Mods.tsx","./src/pages/Profiles.tsx","./src/pages/Settings.tsx"],"version":"5.9.3"}

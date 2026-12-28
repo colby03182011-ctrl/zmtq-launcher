@@ -1,0 +1,31 @@
+[package]
+name = "zmtq-launcher"
+version = "0.1.0"
+description = "Zmtq Launcher desktop app"
+edition = "2021"
+license = "GPL-3.0-only"
+
+# Built on its own (Tauri needs WebView2 / WebKitGTK system libraries).
+[workspace]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+zmtq-core = { path = "../../core" }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["sync"] }
+
+[target.'cfg(windows)'.dependencies]
+keyring = { version = "3", features = ["windows-native"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+opt-level = "s"
+panic = "abort"

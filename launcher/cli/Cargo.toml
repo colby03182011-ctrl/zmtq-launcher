@@ -1,0 +1,15 @@
+[package]
+name = "zmtq-cli"
+description = "Command-line front end for the Zmtq Launcher core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "zmtq"
+path = "src/main.rs"
+
+[dependencies]
+zmtq-core = { path = "../core" }
+tokio.workspace = true
+serde_json.workspace = true
